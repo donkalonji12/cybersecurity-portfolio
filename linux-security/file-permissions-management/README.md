@@ -107,7 +107,7 @@ I also learned that execute permission on a directory allows users to traverse t
 
 ## Project Report
 
-[View the complete project report (PDF)](./Linux_File_Permissions_Management.pdf)
+[View the complete project report (PDF)](https://github.com/donkalonji12/cybersecurity-portfolio/blob/main/linux-security/file-permissions-management/Linux%20File%20Permissions%20Management%20-%20Don%20Kalonji.pdf)
 
 The report contains Linux commands, security findings, before-and-after permissions, remediation steps and screenshots demonstrating the practical work performed.
 
