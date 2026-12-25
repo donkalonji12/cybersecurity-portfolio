@@ -107,7 +107,9 @@ I also learned that execute permission on a directory allows users to traverse t
 
 ## Project Report
 
-The detailed project report and practical evidence are maintained as part of my cybersecurity portfolio.
+[View the complete project report (PDF)](./Linux_File_Permissions_Management.pdf)
+
+The report contains Linux commands, security findings, before-and-after permissions, remediation steps and screenshots demonstrating the practical work performed.
 
 ## Conclusion
 
