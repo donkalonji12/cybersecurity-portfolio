@@ -24,6 +24,16 @@ This portfolio documents my hands-on training, practical laboratories, security 
 
 ## Certification Roadmap
 
+### SQL Security Investigation and Filtering
+
+- Investigated after-hours failed login attempts.
+- Analyzed authentication logs using SQL filters.
+- Identified employees and devices requiring security updates.
+- Applied logical operators and wildcard pattern matching.
+
+**Tools:** SQL, MariaDB, Google Skills Lab
+
+[View Project](sql-security/security-investigation-and-filtering/)
 | Certification | Status |
 |---|---|
 | Google Cybersecurity Professional Certificate | In Progress |
